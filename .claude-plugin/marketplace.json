@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "threading-the-needle-marketplace",
+  "description": "Single-plugin marketplace for Threading The Needle: coordinates parallel multi-stream development across 3 Sonnet worker sessions managed by an Opus session over wave-based workloads.",
+  "owner": {
+    "name": "Modular Solutions Group",
+    "email": "dor@modularsolutionsgroup.com"
+  },
+  "plugins": [
+    {
+      "name": "threading-the-needle",
+      "description": "Turns your session into an Opus manager that decomposes a 24-48hr workload into waves, dispatches briefs to 3 parallel Sonnet workers, runs wave-review smoke-checks and cost telemetry, and self-continues via ScheduleWakeup or subagent completion notifications.",
+      "author": {
+        "name": "Modular Solutions Group",
+        "email": "dor@modularsolutionsgroup.com"
+      },
+      "category": "productivity",
+      "source": "./plugins/threading-the-needle",
+      "homepage": "https://github.com/msgdev1/Threading-The-Needle"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "threading-the-needle",
+  "description": "Turns your session into an Opus manager that decomposes a 24-48hr workload into waves, dispatches briefs to 3 parallel Sonnet workers, runs wave-review smoke-checks and cost telemetry, and self-continues via ScheduleWakeup or subagent completion notifications.",
+  "author": {
+    "name": "Modular Solutions Group",
+    "email": "dor@modularsolutionsgroup.com"
+  }
+}

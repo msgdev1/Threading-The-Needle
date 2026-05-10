@@ -1,0 +1,21 @@
+{
+  "mode": "subagent",
+  "current_wave": 1,
+  "status": "active",
+  "abort": false,
+  "started_at": "<ISO timestamp at setup>",
+  "warned_40hr": false,
+  "total_waves_planned": 6,
+  "rework_cap_per_wave": 3,
+  "rework_iterations": {},
+  "soft_blocks_handled": 0,
+  "workers_done_for_current_wave": [],
+  "cost_ceiling_usd": 15,
+  "cost_tracker": {
+    "opus_total_usd": 0,
+    "sonnet_total_usd": 0,
+    "grand_total_usd": 0,
+    "last_updated_wave": 0
+  },
+  "schema_version": 4
+}
